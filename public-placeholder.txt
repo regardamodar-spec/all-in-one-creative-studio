@@ -1,1 +1,0 @@
-PWA icons and service worker registration are the next production packaging step.
